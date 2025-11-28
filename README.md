@@ -16,9 +16,9 @@ Proficient in Python, R, Java, C/C++, and SQL.
 
 My main interests include Computer Science, Data Science and Artificial Intelligence, and economic models of sustainability, climatology, and agribusiness.
 
-Me around the web 🌎:
-🌎 Website: https://miguel7penteado.github.io
-✉️ E-mail: miguel.penteado@ibge.gov.br
-👨🏽‍🔬 Academic profile: [https://orcid.org/0000-0001-6249-2176](https://orcid.org/0000-0001-6249-2176)
-💼 Professional profile: [https://www.linkedin.com/in/miguel-penteado-760486a9/](https://www.linkedin.com/in/miguel-penteado-760486a9/)
-🆔 ORCID: [https://orcid.org/0000-0001-6249-2176](https://orcid.org/0000-0001-6249-2176)
+## Me around the web 🌎:
+- 🌎 Website: https://miguel7penteado.github.io/
+- ✉️ E-mail: miguel.penteado@ibge.gov.br
+- 👨🏽‍🔬 Academic profile: [https://orcid.org/0000-0001-6249-2176](https://orcid.org/0000-0001-6249-2176)
+- 💼 Professional profile: [https://www.linkedin.com/in/miguel-penteado-760486a9/](https://www.linkedin.com/in/miguel-penteado-760486a9/)
+- 🆔 ORCID: [https://orcid.org/0000-0001-6249-2176](https://orcid.org/0000-0001-6249-2176)
