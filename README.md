@@ -23,3 +23,4 @@ My main interests include Computer Science, Data Science and Artificial Intellig
 - 💼 Professional profile: [https://www.linkedin.com/in/miguel-penteado-760486a9/](https://www.linkedin.com/in/miguel-penteado-760486a9/)
 - 🆔 ORCID: [https://orcid.org/0000-0001-6249-2176](https://orcid.org/0000-0001-6249-2176)
 - 👨🏽‍🔬 MyCitation: [https://scholar.google.com/citations?hl=en&user=BH4DVv4AAAAJ](https://scholar.google.com/citations?hl=en&user=BH4DVv4AAAAJ)
+-    Web of Science [https://www.webofscience.com/wos/author/record/QJV-0102-2026](https://www.webofscience.com/wos/author/record/QJV-0102-2026)
